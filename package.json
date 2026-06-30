@@ -21,7 +21,7 @@
     "oxfmt": "^0.45.0",
     "oxlint": "^1.60.0",
     "typescript": "^6.0.3",
-    "vite": "^6.4.2",
+    "vite": "^6.4.3",
     "vite-ssr-components": "^0.6.1",
     "wrangler": "^4.87.0"
   }
